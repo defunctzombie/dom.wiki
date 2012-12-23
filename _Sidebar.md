@@ -1,26 +1,26 @@
 [[overview]]
 
 ## manipulate
-[[append]]
-[[prepend]]
+* [[append]]
+* [[prepend]]
 
 ## traverse
-[[prev]]
-[[next]]
+* [[prev]]
+* [[next]]
 
 ## iterate
-[[each]]
-[[forEach]]
-[[map]]
-[[filter]]
+* [[each]]
+* [[forEach]]
+* [[map]]
+* [[filter]]
 
 ## style
-[[css]]
-[[addClass]]
-[[removeClass]]
-[[toggleClass]]
+* [[css]]
+* [[addClass]]
+* [[removeClass]]
+* [[toggleClass]]
 
 ## events
-[[on]]
-[[off]]
-[[emit]]
+* [[on]]
+* [[off]]
+* [[emit]]
