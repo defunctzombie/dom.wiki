@@ -1,6 +1,14 @@
+[[length]]  
+[[get]]  
+[[at]]  
+[[first]]  
+[[last]]  
+[[find]]  
+
 ## manipulate
 [[append]]  
-[[prepend]]
+[[prepend]]  
+[[html]]  
 
 ## traverse
 [[prev]]  
@@ -17,6 +25,7 @@
 [[addClass]]  
 [[removeClass]]  
 [[toggleClass]]  
+[[hasClass]]  
 
 ## events
 [[on]]  
