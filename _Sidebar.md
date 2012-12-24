@@ -1,18 +1,20 @@
 [[length]]  
 [[get]]  
 [[at]]  
-[[first]]  
-[[last]]  
-[[find]]  
 
 ## manipulate
 [[append]]  
 [[prepend]]  
 [[html]]  
+[[attr]]
+[[removeAttr]]
 
 ## traverse
+[[find]]  
 [[prev]]  
 [[next]]  
+[[first]]  
+[[last]]  
 
 ## iterate
 [[each]]  
