@@ -6,8 +6,8 @@
 [[append]]  
 [[prepend]]  
 [[html]]  
-[[attr]]
-[[removeAttr]]
+[[attr]]  
+[[removeAttr]]  
 
 ## traverse
 [[find]]  
