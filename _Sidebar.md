@@ -27,6 +27,17 @@
 [[toggleClass]]  
 [[hasClass]]  
 
+## dimensions
+[[outerHeight]]  
+[[innerHeight]]  
+[[contentHeight]]  
+[[scrollHeight]]  
+
+[[outerWidth]]  
+[[innerWidth]]  
+[[contentWidth]]  
+[[scrollWidth]]  
+
 ## events
 [[on]]  
 [[off]]  
