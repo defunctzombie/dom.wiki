@@ -1,6 +1,4 @@
-[[length]]  
-[[get]]  
-[[at]]  
+[[dom]]
 
 ## manipulate
 [[append]]  
@@ -15,6 +13,7 @@
 [[next]]  
 [[first]]  
 [[last]]  
+[[at]]  
 
 ## iterate
 [[each]]  
