@@ -3,6 +3,7 @@
 ## manipulate
 [[append]]  
 [[prepend]]  
+
 [[html]]  
 [[attr]]  
 [[removeAttr]]  
@@ -29,6 +30,9 @@
 [[hasClass]]  
 
 ## dimensions
+[[offset]]
+[[position]]
+
 [[outerHeight]]  
 [[innerHeight]]  
 [[contentHeight]]  
