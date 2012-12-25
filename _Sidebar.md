@@ -30,8 +30,8 @@
 [[hasClass]]  
 
 ## dimensions
-[[offset]]
-[[position]]
+[[offset]]  
+[[position]]  
 
 [[outerHeight]]  
 [[innerHeight]]  
